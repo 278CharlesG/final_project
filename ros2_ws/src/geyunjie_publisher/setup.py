@@ -26,6 +26,7 @@ setup(
     entry_points={
         'console_scripts': [
             'talker = geyunjie_publisher.talker:main',
+            'draw_gyj = geyunjie_publisher.draw_gyj:main',
         ],
     },
 )
