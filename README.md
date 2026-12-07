@@ -1,6 +1,6 @@
 # ROS_TUT
 
-https://github.com/278CharlesG/final_project/edit/geyunjie/README.md
+https://github.com/278CharlesG/final_project
 
 
 rqt_graph
