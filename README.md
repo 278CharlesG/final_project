@@ -18,3 +18,6 @@ publish
 
 image layer
 <img width="3729" height="2092" alt="image" src="https://github.com/user-attachments/assets/b2258179-63f8-4a50-be61-e3301fae3673" />
+
+turtle with name
+<img width="2526" height="932" alt="image" src="https://github.com/user-attachments/assets/50a0c508-8589-4927-b22a-2123e85bf3e8" />
